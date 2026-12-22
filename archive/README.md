@@ -7,6 +7,7 @@ Each filename is irish-trad-session_yyyy-mm-dd_hh-mm-ss.pdf.
 The newest ones are at the top.
 
 <!-- ARCHIVE_INDEX_START -->
+- [irish-trad-session_2026-12-22_13-46-28.pdf](irish-trad-session_2026-12-22_13-46-28.pdf)
 - [irish-trad-session_2026-12-16_02-07-30.pdf](irish-trad-session_2026-12-16_02-07-30.pdf)
 - [irish-trad-session_2026-12-08_17-58-28.pdf](irish-trad-session_2026-12-08_17-58-28.pdf)
 - [irish-trad-session_2026-12-02_01-52-09.pdf](irish-trad-session_2026-12-02_01-52-09.pdf)
